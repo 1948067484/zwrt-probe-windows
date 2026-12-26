@@ -1,5 +1,9 @@
 # ZWRT 通用只读探针启动工具 · Windows x64
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+仓库：<https://github.com/1948067484/zwrt-probe-windows> · 下载：<https://github.com/1948067484/zwrt-probe-windows/releases/latest> · 配套新机型生成/安装器脚本在 <https://github.com/1948067484/zwrt-uboot>（`tools/zwrt_zte/probe_to_uboot.py`、`.github/workflows/build-from-probe.yml`）
+
 把 ZX27913x 通用只读探针的手动启动流程做成一个 Windows 图形工具：**串口自动中断原厂 U-Boot → 设置网络参数 → 内置只读 TFTP 把探针加载进 RAM → 自动选择新版 `bootm` 分步或旧版 `go` 跳转 → 等待探针横幅与 CLI 提示符 → 自动执行 `zwrtprobe` 并做 CRC32 校验**。全程纯内存运行，不刷写、不修改设备任何分区。
 
 - 程序：`zwrt-probe-launcher.exe`（Windows x64，单文件，内置两枚探针镜像与图标/清单资源）
