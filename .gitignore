@@ -1,0 +1,9 @@
+# Build outputs / local runtime data
+zwrt-probe-launcher.exe
+*.exe
+build/
+backups/
+logs/
+*.log
+*.local
+.DS_Store
